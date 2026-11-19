@@ -1,0 +1,11 @@
+# Sites surveillés : une adresse par ligne, suivie du code HTTP attendu.
+# 200 = page publique ; 401 = site protégé par mot de passe (préproduction), ce qui prouve
+# que le serveur répond. Les lignes qui commencent par # sont ignorées.
+
+https://demo-artisan.devfool.fr 200
+https://demo-association.devfool.fr 200
+https://demo-gite.devfool.fr 200
+https://catalogue.demo.devfool.fr 401
+
+# Quand web.devfool.fr sera en ligne (jour J) :
+# https://web.devfool.fr 200
