@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Surveillance des sites devfool/web, lancée toutes les 5 minutes par GitHub Actions.
+// Surveillance des sites devfool/web, lancée toutes les 15 minutes par GitHub Actions.
 //   node surveiller.mjs          vérifie chaque site de sites.txt, alerte quand un état change
 //   node surveiller.mjs bilan    envoie en plus le bilan de la semaine (preuve que tout tourne)
 // Contrôles : code HTTP attendu, certificat valable encore CERTIFICAT_JOURS jours au moins.

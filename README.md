@@ -1,6 +1,6 @@
 # devfool-surveillance
 
-Vérifie toutes les 5 minutes que les sites listés dans `sites.txt` répondent et que leur
+Vérifie toutes les 15 minutes que les sites listés dans `sites.txt` répondent et que leur
 certificat HTTPS est valable encore 14 jours au moins. Une alerte part sur le téléphone
 (ntfy) quand un site tombe ou revient, et un bilan chaque lundi matin.
 
