@@ -1,6 +1,6 @@
 {
-  "https://demo-artisan.devfool.fr": "ne répond pas (UND_ERR_CONNECT_TIMEOUT)",
-  "https://demo-association.devfool.fr": "ne répond pas (UND_ERR_CONNECT_TIMEOUT)",
-  "https://demo-gite.devfool.fr": "ne répond pas (UND_ERR_CONNECT_TIMEOUT)",
-  "https://catalogue.demo.devfool.fr": "ne répond pas (UND_ERR_CONNECT_TIMEOUT)"
+  "https://demo-artisan.devfool.fr": "ne répond pas (EHOSTUNREACH)",
+  "https://demo-association.devfool.fr": "ne répond pas (EHOSTUNREACH)",
+  "https://demo-gite.devfool.fr": "ne répond pas (EHOSTUNREACH)",
+  "https://catalogue.demo.devfool.fr": "ne répond pas (EHOSTUNREACH)"
 }
